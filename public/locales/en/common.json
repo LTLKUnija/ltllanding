@@ -374,7 +374,7 @@
       "cashTransaction": "Cash transactions:",
       "cashDepositYourAccount": "Cash deposit to your current account, EUR",
       "amountDeposited": "of the amount deposited. Not applicable up to 3000 EUR/month",
-      "cashDepositOnotherAccount": "Grynųjų pinigų įnešimas į kito asmens einamąją sąskaitą, EUR",
+      "cashDepositOnotherAccount": "Cash deposit to another person's current account, EUR",
       "cashPayment": "Cash payment*",
       "cashPaymentLegal": "Cash payment",      
       "onTheAmount": "on the amount",
